@@ -1,4 +1,4 @@
-# Mobile Recharge Application
+#scheme eligilbility system
 
 A full-stack mobile recharge application with React frontend, Node.js/Express backend, and MongoDB database.
 
